@@ -16,7 +16,7 @@ export default async function ProductsPage({ searchParams }: { searchParams: Pro
           </li>
         ))}
       </ul>
-      <p>{pages} page(s)</p>
+      <p>{items.length ? `${pages} page(s)` : "Nothing here yet."}</p>
     </main>
   );
 }
