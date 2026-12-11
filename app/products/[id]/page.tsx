@@ -13,7 +13,7 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
       <h1>{product.name}</h1>
       <p>{formatPrice(product.price)}</p>
       <p>{tagLine(product)}</p>
-      <p>{inStock(product) ? `${product.stock} in stock` : "Sold out"}</p>
+      <p>{inStock(product) ? `${product.stock} left` : "Sold out"}</p>
       <p>New since {addedLabel(product)}</p>
     </main>
   );
